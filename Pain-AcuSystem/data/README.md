@@ -6,6 +6,7 @@
 |---|---|
 | `腰骶臀背部疼痛子集.xlsx` | 腰骶臀背部疼痛类疾病的知识库子集（33 个疾病，约 520 条），含指南内容与参考书的诊断类要点 |
 | `穴位库.xlsx` | 穴位库（419 穴）：定位、刺法与深度、深度上限、安全提示、解剖危险区、妊娠禁忌 |
+| guideline.xlsx |	指南与专家共识来源索引（220 份），包含指南编号、原始中文标题及发布年份 |
 
 ## 知识库子集
 
@@ -29,6 +30,10 @@
 - 指南与专家共识：按原文逐项抽提为结构化字段（证型、主症、舌脉、疗法、穴位、推荐等级等），长段落已压缩。
 - 参考书（《实用疼痛学》《常见疼痛综合征图谱》《少见疼痛综合征》《疼痛的症状与体征图解》《中国疼痛病诊疗规范》）：仅收录诊断要点、体格检查、危险信号与鉴别诊断，且已整理为条目式要点（试验名 + 阳性意义；情形 → 需警惕的疾病；鉴别疾病 + 区分点），不含书籍原文段落。
 
+## 指南来源索引
+
+guideline.xlsx 提供 220 份指南与专家共识的来源索引（GL001–GL220），包含指南编号、原始中文标题及发布年份，以支持知识来源的透明性与可追溯性。该文件仅提供来源索引，不包含指南全文。
+
 ## 未公开的内容
 
 - 完整知识库（约 2 万条知识单元，覆盖全部疾病）及参考书原文与卡片：涉及第三方版权，可在合理申请下向通讯作者索取；
@@ -46,5 +51,6 @@ This folder contains the public part of the retrieval knowledge base used by Pai
 
 - `腰骶臀背部疼痛子集.xlsx` — a subset covering 33 lumbar, sacral, gluteal and back pain conditions (about 520 entries). It contains structured guideline content (diagnosis, syndrome patterns, acupuncture and other treatments with recommendation grades) and itemised diagnostic points, physical examination tests, red flags and differential diagnoses summarised from five pain reference books. Every entry cites its source by full title.
 - `穴位库.xlsx` — the complete acupoint library (419 acupoints), with location, needling method and depth, depth limit, safety notes, anatomical risk areas and pregnancy contraindications.
+- guideline.xlsx — a reference index of 220 clinical guidelines and expert consensus documents (GL001–GL220), including guideline identifiers, original Chinese titles and publication years, to support source transparency and traceability. The index does not contain the full texts of the guidelines.
 
 The full knowledge base (about 20,000 units) and the reference-book texts are not redistributed because of third-party copyright; they are available from the corresponding author upon reasonable request. Copyright of the source material remains with the original guideline issuers, authors and publishers. The data are provided for non-commercial research use only and are not a substitute for clinical judgement.
