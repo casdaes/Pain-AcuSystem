@@ -70,7 +70,7 @@ python scripts/08_analyze_study.py
 python scripts/15_validate_outputs.py
 
 # Pain-AcuSystem deployment inference
-python scripts/30_a4_infer.py --input case.txt
+python scripts/26_a4_infer.py --input case.txt
 ```
 
 ## Data and privacy
