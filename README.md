@@ -16,7 +16,7 @@ Lingling Liu and Wenbo Yang contributed equally to this article.
 
 ## License
 
-The designated components of Pain-AcuSystem v1.0 are subject to the **Pain-AcuSystem Research and Responsible Use License v1.0**.
+The designated components of Pain-AcuSystem v1.0 are subject to the **Pain-AcuSystem Academic Research and Responsible Use License v1.0**.
 
 - Non-commercial academic research, education, and scientific evaluation are permitted under the terms of the License.
 - Commercial use and actual clinical applications require separate prior written authorization.
