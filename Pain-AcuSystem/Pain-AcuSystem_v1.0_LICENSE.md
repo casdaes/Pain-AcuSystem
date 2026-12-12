@@ -1,10 +1,10 @@
 PAIN-ACUSYSTEM RESEARCH AND RESPONSIBLE USE LICENSE v1.0
 
-DRAFT FOR LEGAL REVIEW | English controlling text, except where mandatory law provides otherwise.
+English controlling text, except where mandatory law provides otherwise.
 
 Copyright © 2026 Institute of Basic Theory for Chinese Medicine, China Academy of Chinese Medical Sciences
 Project: Pain-AcuSystem v1.0
-Covered Release and Components: Pain-AcuSystem v1.0 (the research version described in the paper published by Wiley), limited to components expressly designated as subject to this License.
+Covered Release and Components: Pain-AcuSystem v1.0 (described in the manuscript submitted to Pain Research and Management), limited to components expressly designated as subject to this License.
 Licensing Contacts: casdae@163.com; 1010475095@qq.com
 Effective Date: October 30, 2026
 
@@ -27,7 +27,7 @@ Lingling Liu and Wenbo Yang contributed equally to this article.
 
 * Corresponding author designated in this License: Yuping Zhao (zhaoyp@ibtcm.ac.cn).
 
-Authorship or institutional affiliation does not establish ownership of intellectual property rights in the model or authority to grant licenses. The licensing contact addresses do not automatically correspond to any particular corresponding author. English author names and institutional affiliations must be verified against the official Wiley publication.
+Authorship or institutional affiliation does not establish ownership of intellectual property rights in the model or authority to grant licenses. The licensing contact addresses do not automatically correspond to any particular corresponding author. 
 
 1. DEFINITIONS
 
